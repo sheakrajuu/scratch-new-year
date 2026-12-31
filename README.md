@@ -13,6 +13,10 @@ A responsive, interactive New Year surprise built as a single HTML file.
 
 ## Run
 
-Open `scratch-new-year.html` directly in a modern browser.
+Open `index.html` directly in a modern browser.
 
 No installation or build step is required.
+
+## Deploy to Vercel
+
+Import this folder as a project in Vercel. `index.html` is the root entry page, so the deployed site opens it automatically.
